@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "industry-research"
+version = "0.1.0"
+description = "可扩展的行业/赛道研究与公司背调自动化工具集"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+industry-research = "industry_research.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/industry_research"]

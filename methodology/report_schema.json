@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "modes": {
+    "company": {
+      "required_headings": [
+        "工商速览与硬伤核验",
+        "公司业务与产品实况",
+        "所在行业与赛道分析",
+        "岗位拆解与人岗匹配评估",
+        "面试业务切入点与必问清单",
+        "证据来源与社媒直达"
+      ],
+      "registry_heading": "工商速览与硬伤核验",
+      "max_registry_section_ratio": 0.25,
+      "compact_table_required": true,
+      "social_links_heading": "证据来源与社媒直达"
+    },
+    "industry": {
+      "required_headings": [
+        "赛道定位与核心结论",
+        "市场格局与代表玩家",
+        "商业模式与关键变量",
+        "机会风险与切入判断",
+        "证据来源与检索直达"
+      ]
+    }
+  },
+  "forbidden_patterns": [
+    "未提供求职者履历",
+    "不假设求职者履历",
+    "未查到风险\\s*[≠=＝]\\s*无风险",
+    "未查到风险不等于无风险",
+    "成立时间短.*无法排除",
+    "信息透明度偏低"
+  ],
+  "social_platforms": {
+    "bilibili": {
+      "label": "B站",
+      "search_url_template": "https://search.bilibili.com/all?keyword={query}"
+    },
+    "zhihu": {
+      "label": "知乎",
+      "search_url_template": "https://www.zhihu.com/search?type=content&q={query}"
+    },
+    "xiaohongshu": {
+      "label": "小红书",
+      "search_url_template": "https://www.xiaohongshu.com/search_result?keyword={query}"
+    },
+    "douyin": {
+      "label": "抖音",
+      "search_url_template": "https://www.douyin.com/search/{query}"
+    }
+  },
+  "disabled_channels": [
+    "wechat_official_account",
+    "sogou_wechat",
+    "wechat_channels",
+    "maimai"
+  ],
+  "qcc_policy": {
+    "max_calls": 3,
+    "allowed_tools": {
+      "company": [
+        "get_company_registration_info",
+        "get_company_profile"
+      ],
+      "risk": [
+        "get_company_risk_scan"
+      ]
+    }
+  }
+}
